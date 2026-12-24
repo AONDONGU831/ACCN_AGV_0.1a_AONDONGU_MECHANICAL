@@ -1,2 +1,1 @@
-# ACCN_AGV_0.1a_AONDONGU_MECHANICAL
-Structural base frame engineered to support payloads, house sensors, and guide automated vehicles. (98 characters) If you let me know the target audience (such as engineers, investors, or students) or specific AGV type (tugger, forklift, or unit load), I can tailor the wording further.
+Designed a 3D Automated Guided Vehicle (AGV) chassis using Onshape CAD software. The model provides a structural framework for mounting wheels, motors, batteries, sensors, and control components, with emphasis on stability, efficient space utilisation, component arrangement, and future modifications.
